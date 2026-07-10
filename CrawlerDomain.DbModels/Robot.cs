@@ -1,4 +1,4 @@
-﻿namespace CrawlerDbModels;
+﻿namespace CrawlerDomain.DbModels;
 
 public sealed class Robot
 {

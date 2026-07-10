@@ -7,6 +7,6 @@
     <Folder Name="/SystemTools/">
         <Project Path="../SystemTools/SystemTools.SystemToolsShared/SystemTools.SystemToolsShared.csproj" />
     </Folder>
-    <Project Path="CrawlerDbModels/CrawlerDbModels.csproj" />
-    <Project Path="CrawlerRepoInterfaces/CrawlerRepoInterfaces.csproj" />
+    <Project Path="CrawlerDomain.DbModels/CrawlerDomain.DbModels.csproj" />
+    <Project Path="CrawlerDomain.RepoInterfaces/CrawlerDomain.RepoInterfaces.csproj" />
 </Solution>

@@ -1,4 +1,4 @@
-namespace CrawlerDbModels;
+namespace CrawlerDomain.DbModels;
 
 public sealed class TaskStartPoint
 {
@@ -11,8 +11,7 @@ public sealed class TaskStartPoint
     public TaskModel TaskNavigation
     {
         get =>
-            _taskNavigation ??
-            throw new InvalidOperationException("Uninitialized property: " + nameof(TaskNavigation));
+            _taskNavigation ?? throw new InvalidOperationException("Uninitialized property: " + nameof(TaskNavigation));
         set => _taskNavigation = value;
     }
 }

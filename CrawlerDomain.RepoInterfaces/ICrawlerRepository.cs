@@ -1,10 +1,10 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Net;
-using CrawlerDbModels;
+using CrawlerDomain.DbModels;
 using Microsoft.EntityFrameworkCore.Storage;
 
-namespace CrawlerRepoInterfaces;
+namespace CrawlerDomain.RepoInterfaces;
 
 public interface ICrawlerRepository
 {
@@ -72,7 +72,7 @@ public interface ICrawlerRepository
     void ClearTermsTail(int batchPartId, int urlId, int position);
     void EditTermByUrl(TermByUrl termByUrl, Term term);
     ContentAnalysis? GetContentAnalysis(int batchPartBpId, int urlId);
-    ContentAnalysis? GetContentAnalysisByUrlName(int batchPartBpId, string checkedUrlName);
+    ContentAnalysis? GetContentAnalysisByUrlName(int batchPartBpId, Uri checkedUrlName);
     void DeleteContentAnalysis(ContentAnalysis contentAnalysis);
 
     UrlModel UpdateUrlData(UrlModel urlForProcess);

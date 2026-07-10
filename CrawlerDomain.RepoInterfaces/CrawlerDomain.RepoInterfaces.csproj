@@ -7,7 +7,11 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\CrawlerDbModels\CrawlerDbModels.csproj" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CrawlerDomain.DbModels\CrawlerDomain.DbModels.csproj" />
   </ItemGroup>
 
 </Project>

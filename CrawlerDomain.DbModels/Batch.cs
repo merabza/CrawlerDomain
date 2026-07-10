@@ -2,7 +2,7 @@
 
 using SystemTools.SystemToolsShared;
 
-namespace CrawlerDbModels;
+namespace CrawlerDomain.DbModels;
 
 public sealed class Batch : ItemData
 {

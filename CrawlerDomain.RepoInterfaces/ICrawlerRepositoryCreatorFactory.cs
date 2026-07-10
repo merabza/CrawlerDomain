@@ -1,4 +1,4 @@
-﻿namespace CrawlerRepoInterfaces;
+﻿namespace CrawlerDomain.RepoInterfaces;
 
 public interface ICrawlerRepositoryCreatorFactory
 {
