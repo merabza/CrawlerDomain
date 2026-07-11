@@ -71,7 +71,9 @@ public interface ICrawlerRepository
     TermByUrl? GeTermByUrlEntry(int batchPartId, int urlId, int position);
     void ClearTermsTail(int batchPartId, int urlId, int position);
     void EditTermByUrl(TermByUrl termByUrl, Term term);
+
     ContentAnalysis? GetContentAnalysis(int batchPartBpId, int urlId);
+
     //ContentAnalysis? GetContentAnalysisByUrlName(int batchPartBpId, Uri checkedUrlName);
     void DeleteContentAnalysis(ContentAnalysis contentAnalysis);
 
