@@ -72,7 +72,7 @@ public interface ICrawlerRepository
     void ClearTermsTail(int batchPartId, int urlId, int position);
     void EditTermByUrl(TermByUrl termByUrl, Term term);
     ContentAnalysis? GetContentAnalysis(int batchPartBpId, int urlId);
-    ContentAnalysis? GetContentAnalysisByUrlName(int batchPartBpId, Uri checkedUrlName);
+    //ContentAnalysis? GetContentAnalysisByUrlName(int batchPartBpId, Uri checkedUrlName);
     void DeleteContentAnalysis(ContentAnalysis contentAnalysis);
 
     UrlModel UpdateUrlData(UrlModel urlForProcess);
@@ -84,4 +84,7 @@ public interface ICrawlerRepository
     long GetUrlsCount(int batchPartId);
     long GetTermsCount();
     long GetLoadedUrlsCount(int batchPartId);
+    int GetHostId(string host);
+    int GetExtensionId(string extension);
+    int GetSchemeId(string scheme);
 }
