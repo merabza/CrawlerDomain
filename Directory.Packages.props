@@ -6,6 +6,5 @@
   <ItemGroup>
     <PackageVersion Include="Microsoft.EntityFrameworkCore" Version="10.0.10" />
     <PackageVersion Include="SonarAnalyzer.CSharp" Version="10.29.0.143774" />
-    <PackageVersion Include="SystemTools.SystemToolsShared" Version="1.0.9691.25983" />
   </ItemGroup>
 </Project>
